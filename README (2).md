@@ -172,30 +172,3 @@ Table    : resume_data
 ```
 
 > Update the credentials in `Resume.py` if your MySQL setup is different.
-
----
-
-## Future Improvements
-
-- [ ] OCR support for scanned/image-based resumes (Tesseract / Google Vision)
-- [ ] BERT-based contextual skill inference
-- [ ] Multilingual resume support (mBERT)
-- [ ] Resume scoring and candidate ranking
-- [ ] Integration with Applicant Tracking Systems (ATS)
-- [ ] Export parsed data to CSV or Excel
-- [ ] Dashboard with analytics and skill distribution charts
-
----
-
-## Acknowledgements
-
-- HuggingFace Transformers — summarization pipeline
-- SpaCy — NLP and named entity recognition
-- PyMuPDF — PDF text and font extraction
-- Streamlit — interactive web interface
-
----
-
-## License
-
-This project is open source under the [MIT License](LICENSE).
