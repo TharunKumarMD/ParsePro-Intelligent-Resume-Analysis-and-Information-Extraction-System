@@ -1,0 +1,12 @@
+pandas 
+numpy 
+streamlit
+spacy 
+mysql-connector-python
+transformers
+spacy
+tensorflow
+PyMuPDF==1.23.8
+keras
+tf-keras 
+
